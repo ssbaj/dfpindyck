@@ -1,0 +1,32 @@
+e_dfpindyck<-function(explaining=0){
+
+  if(explaining==0) {
+  cat("  ", '\n')
+  cat("\033[1;32m## Statistics for PA and AI dataset ----------- \033[0m", '\n')
+  cat("\033[1;32m  Dataset ---- \033[0m", '\n')
+  cat("   ", '\n')
+  cat("auto1", '\n')
+  cat("auto2", '\n')
+  cat("cause", '\n')
+  cat("cons1", '\n')
+  cat("cons2", '\n')
+  cat("EXER15_5", '\n')
+  cat("EXPEND", '\n')
+  cat("garch", '\n')
+  cat("GAS", '\n')
+  cat("house", '\n')
+  cat("inven", '\n')
+  cat("KLEIN", '\n')
+  cat("lwage", '\n')
+  cat("macro", '\n')
+  cat("oil", '\n')
+  cat("PATENT1", '\n')
+  cat("PATENT2", '\n')
+  cat("POLUTE", '\n')
+  cat("random", '\n')
+  cat("sales", '\n')
+  cat("tbill", '\n')
+  cat("vote", '\n')
+  cat("   ", '\n')
+  } }
+
